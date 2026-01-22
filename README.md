@@ -13,3 +13,5 @@ This project provides a pipeline for voice conversion and generation using diffu
 
 To be completed.
 
+
+> Daily check update on 2026-01-22T05:48:56Z
